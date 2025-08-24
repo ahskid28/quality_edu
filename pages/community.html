@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta charset="UTF-8">
+    <title>Community | Student Hub</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/community.css">
+</head>
+<body>
+    <header>
+        <button class="btn-ghost" style="position:absolute; right:16px; top:16px" data-action="toggle-dark" title="Toggle dark mode">🌓</button>
+        <h1>Community & Peer Support</h1>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="resources.html">Resources</a>
+        <a href="community.html">Community</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <main>
+        <h2>Hanging Out Spot 🚀</h2>
+        <div class="hangout">
+            <label for="studentMsg">Say something to your class:</label><br>
+            <input id="studentMsg" maxlength="180" placeholder="Hello everyone!">
+            <button onclick="postMsg()">Post</button>
+            <ul id="msgBoard"></ul>
+        </div>
+
+        <h2>Seniors & Juniors Help Club</h2>
+        <div>
+            <p>
+                Need help? Ask your seniors or help juniors!
+            </p>
+            <button onclick="askHelp()">Ask for Help</button>
+        </div>
+    </main>
+    <footer>
+        &copy; 2025 Student Hub
+    </footer>
+    
+    <script src="../js/script.js"></script>
+    <script src="../js/community.js"></script>
+</body>
+</html>

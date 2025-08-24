@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta charset="UTF-8">
+    <title>Resources | Student Hub</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/resources.css">
+</head>
+<body>
+    <header>
+        <button class="btn-ghost" style="position:absolute; right:16px; top:16px" data-action="toggle-dark" title="Toggle dark mode">🌓</button>
+        <h1>Learning Resources</h1>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="resources.html">Resources</a>
+        <a href="community.html">Community</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <main>
+        <h2>Must-Have Supplies</h2>
+        <div class="products">
+            <div class="product">
+                <img src="../images/book1.jpg" alt="Textbook" width="90">
+                <span><b>Mathematics Textbook</b></span>
+                <a href="https://www.amazon.in/dp/BOOK-LINK" target="_blank">Buy</a>
+            </div>
+            <div class="product">
+                <img src="../images/notebook.jpg" alt="Notebook" width="90">
+                <span><b>Class Notebook</b></span>
+                <a href="https://www.flipkart.com/notebook-link" target="_blank">Buy</a>
+            </div>
+            <div class="product">
+                <img src="../images/pen.jpg" alt="Pen" width="90">
+                <span><b>Blue Ball Pen (Pack)</b></span>
+                <a href="https://www.amazon.in/pen-link" target="_blank">Buy</a>
+            </div>
+            <div class="product">
+                <img src="../images/geometry.jpg" alt="Geometry Box" width="90">
+                <span><b>Geometry Box</b></span>
+                <a href="https://www.flipkart.com/geometry-box-link" target="_blank">Buy</a>
+            </div>
+        </div>
+
+        <h2>Curated Video Lessons</h2>
+        <div class="videos">
+            <iframe width="340" height="190" src="https://www.youtube.com/embed/5MgBikgcWnY" title="Crash Course Study Skills"></iframe>
+            <iframe width="340" height="190" src="https://www.youtube.com/embed/8pul12KGAGk" title="Math for Beginners"></iframe>
+        </div>
+
+        <h2>Study Material</h2>
+        <ul>
+            <li><a href="https://www.khanacademy.org/" target="_blank">Khan Academy - Learn Anything</a></li>
+            <li><a href="https://ocw.mit.edu/" target="_blank">MIT OpenCourseWare</a></li>
+            <li><a href="https://drive.google.com/materials-link/" target="_blank">Class Notes (Google Drive)</a></li>
+        </ul>
+
+        <h2>Try a Quiz!</h2>
+        <div id="quiz-box"></div>
+    
+    <section class="container">
+        <h2>Find Learning Resources</h2>
+        <form id="resourceSearch" class="card">
+            <label>Search topic, book, or word:</label>
+            <input id="query" type="text" placeholder="e.g., photosynthesis, calculus, gravity" style="width:100%; padding:10px; border:1px solid #bcd; border-radius:8px" />
+            <div style="margin-top:10px;">
+                <button class="btn-primary" type="submit">Search</button>
+                <button class="btn-ghost" type="reset" onclick="document.getElementById('results').innerHTML=''">Clear</button>
+            </div>
+        </form>
+        <div id="results"></div>
+    </section>
+
+    <section class="container">
+        <h2>Free Education — Start Here</h2>
+        <div class="card">
+            <p>High-quality, free resources for learners who can’t afford paid schooling:</p>
+            <ul>
+                <li><a target="_blank" rel="noopener" href="https://www.khanacademy.org/">Khan Academy</a> — math, science, arts.</li>
+                <li><a target="_blank" rel="noopener" href="https://ocw.mit.edu/">MIT OpenCourseWare</a> — full university courses.</li>
+                <li><a target="_blank" rel="noopener" href="https://nptel.ac.in/">NPTEL</a> — Indian MOOCs by IITs/IISc.</li>
+                <li><a target="_blank" rel="noopener" href="https://www.ck12.org/student/">CK-12</a> — K-12 textbooks and practice.</li>
+                <li><a target="_blank" rel="noopener" href="https://www.coursera.org/courses?price=0">Coursera (free courses)</a></li>
+                <li><a target="_blank" rel="noopener" href="https://www.edx.org/learn">edX (audit for free)</a></li>
+                <li><a target="_blank" rel="noopener" href="https://openstax.org/subjects">OpenStax</a> — free, peer‑reviewed textbooks.</li>
+                <li><a target="_blank" rel="noopener" href="https://swayam.gov.in/">SWAYAM</a> — Government of India e-learning.</li>
+            </ul>
+        </div>
+    </section>
+    
+</main>
+    <footer>
+        &copy; 2025 Student Hub
+    </footer>
+    
+    <script src="../js/script.js"></script>
+    <script src="../js/resources.js"></script>
+</body>
+</html>

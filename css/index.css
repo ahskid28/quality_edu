@@ -1,0 +1,12 @@
+.quick-links {
+    margin: 28px 0 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+}
+
+/* Responsive buttons */
+@media (max-width: 500px) {
+    .quick-links { flex-direction: column; gap: 14px; }
+}

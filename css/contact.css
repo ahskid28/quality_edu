@@ -1,0 +1,21 @@
+form {
+    background: #e4eaff;
+    padding: 18px;
+    border-radius: 7px;
+    display: flex;
+    flex-direction: column;
+    max-width: 480px;
+    margin-bottom: 22px;
+}
+form input, form textarea {
+    margin: 7px 0;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #bcd;
+}
+.llm-section {
+    background: #f6ffe5;
+    padding: 13px;
+    border-radius: 7px;
+    max-width: 500px;
+}

@@ -1,0 +1,15 @@
+.hangout {
+    background: #e6ffe4;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 18px;
+}
+#msgBoard {
+    margin-top: 16px;
+    list-style: disc;
+}
+
+button {
+    margin-left: 8px;
+    margin-top: 7px;
+}
